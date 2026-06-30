@@ -1,10 +1,54 @@
-# Python-generated files
+# --- Python ---
 __pycache__/
 *.py[oc]
-build/
+*.so
+*.egg-info/
+*.egg
 dist/
+build/
 wheels/
-*.egg-info
+lib64/
+parts/
+sdist/
+var/
+*.manifest
+*.spec
 
 # Virtual environments
-.venv
+.venv/
+venv/
+env/
+.env/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Data files (large, not source) ---
+*.csv
+*.zip
+*.parquet
+*.feather
+*.pickle
+*.pkl
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- uv / pip ---
+pip-selfcheck.json
+
+# --- project-specific ---

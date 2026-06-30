@@ -1,8 +1,9 @@
 import pandas as pd
+import matplotlib.pyplot as plt
 
-df = pd.read_csv('premier-league-matches-19922022.zip')
+df = pd.read_csv('premier-league-matches.csv')
 
-print(df.shape)
-print(df.head())
-print(df.dtypes)
-print(df.isnull().sum())
+df['result'] = df['FTR'].map({'H': 'Home Win', 'A': 'Away Win', 'D': 'Draw'})
+
+print(df['result'].value_counts())
+print(df['result'].value_counts(normalize=True).round(3))

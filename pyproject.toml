@@ -1,10 +1,12 @@
 [project]
 name = "pl-match-pred"
 version = "0.1.0"
-description = "Add your description here"
+description = "Premier League match outcome prediction using logistic regression"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.11.0",
     "pandas>=3.0.3",
+    "scikit-learn>=1.6",
+    "seaborn>=0.13",
 ]
